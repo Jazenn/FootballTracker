@@ -17,6 +17,7 @@ FOOTBALL_DATA_KEY = os.getenv("API_FOOTBALL_DATA") or os.getenv("FOOTBALL_DATA_K
 
 # ─── Lookahead window ──────────────────────────────────────────────────────────
 LOOKAHEAD_DAYS = 60
+TSDB_LOOKAHEAD_DAYS = 180
 
 # ─── Primary: football-data.org (Free & Current) ───────────────────────────────
 FD_COMPETITIONS = [
@@ -41,6 +42,13 @@ TSDB_TEAMS = [
     {"id": 133905, "name": "Elftal mannen"},
     {"id": 136818, "name": "Elftal vrouwen"},
     {"id": 140210, "name": "Elftal O21"},
+]
+
+# ─── Secondary: OnsOranje National Teams (Scraped) ─────────────
+ONSORANJE_TEAMS = [
+    {"url": "https://www.onsoranje.nl/teams/185184/programma", "category": "Elftal mannen"},
+    {"url": "https://www.onsoranje.nl/teams/207834/programma", "category": "Elftal vrouwen"},
+    {"url": "https://www.onsoranje.nl/teams/185185/programma", "category": "Elftal O21"},
 ]
 
 # ─── Display Name Mapping ──────────────────────────────────────────────────────
